@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book Visibility Monitor</title>
+<style>
+body{font:16px system-ui;margin:2rem auto;max-width:1100px;padding:0 1rem;color:#222}
+h1{margin-bottom:.2rem}.muted{color:#666}.stats{display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0}
+.stat{border:1px solid #ddd;border-radius:10px;padding:1rem;min-width:150px}
+table{border-collapse:collapse;width:100%;margin-top:1rem}th,td{border-bottom:1px solid #ddd;padding:.65rem;text-align:left;vertical-align:top}
+a{color:#0756a5}.pill{font-size:.8rem;color:#555}
+</style></head><body>
+<h1>Book Visibility Monitor</h1><p class="muted">Public search observations only. Not an Amazon ranking guarantee or a source of sales/royalty data.</p>
+<div class="stats"><div class="stat"><b id="total">—</b><br>Total books</div><div class="stat"><b id="checked">—</b><br>Books with a saved check</div><div class="stat"><b id="updated">—</b><br>Last update (UTC)</div></div>
+<p id="status">Loading monitoring data…</p>
+<table><thead><tr><th>ASIN / Amazon listing</th><th>Last checked</th><th>Public search results</th></tr></thead><tbody id="rows"></tbody></table>
+<script>
+fetch('./data/index.json').then(r=>r.json()).then(d=>{
+ document.getElementById('total').textContent=d.books_total;
+ document.getElementById('checked').textContent=d.books_with_results;
+ document.getElementById('updated').textContent=d.checked_at||'Not yet run';
+ document.getElementById('status').textContent=d.errors?.length?`${d.errors.length} recent request error(s); public search may rate-limit automated requests.`:'Monitoring data loaded.';
+ const rows=document.getElementById('rows');
+ (d.latest_records||[]).forEach(x=>{
+  const tr=document.createElement('tr');
+  const a=document.createElement('a');a.href=x.amazon_url;a.textContent=x.asin;a.target='_blank';a.rel='noopener';
+  const td1=document.createElement('td');td1.append(a);
+  const td2=document.createElement('td');td2.textContent=x.checked_at||'—';
+  const td3=document.createElement('td');
+  if(x.results?.length){x.results.forEach((r,i)=>{const p=document.createElement('div');const l=document.createElement('a');l.href=r.url;l.textContent=(i+1)+'. '+r.title;l.target='_blank';l.rel='noopener';p.append(l);td3.append(p);});}
+  else td3.textContent='No parsed results';
+  tr.append(td1,td2,td3);rows.append(tr);
+ });
+}).catch(()=>document.getElementById('status').textContent='No data yet. Enable the GitHub Action and wait for its first successful run.');
+</script></body></html>
