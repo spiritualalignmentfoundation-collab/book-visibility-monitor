@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-12T00:38:37.021940+00:00",
+  "checked_at": "2026-12-12T02:31:09.584352+00:00",
   "books_total": 23,
   "books_with_results": 16,
   "latest_records": [
     {
       "asin": "B0HFC3RC4T",
       "amazon_url": "https://www.amazon.com/dp/B0HFC3RC4T",
-      "checked_at": "2026-12-12T00:38:37.021940+00:00",
+      "checked_at": "2026-12-12T02:31:09.584352+00:00",
       "query": "\"B0HFC3RC4T\" OR \"https://www.amazon.com/dp/B0HFC3RC4T\"",
       "results": [],
       "amazon_domain_found": false
