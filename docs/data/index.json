@@ -1,8 +1,16 @@
 {
-  "checked_at": "2026-12-12T11:09:04.778121+00:00",
+  "checked_at": "2026-12-12T12:17:46.721626+00:00",
   "books_total": 23,
-  "books_with_results": 19,
+  "books_with_results": 20,
   "latest_records": [
+    {
+      "asin": "B0HTY113KC",
+      "amazon_url": "https://www.amazon.com/dp/B0HTY113KC",
+      "checked_at": "2026-12-12T12:17:46.721626+00:00",
+      "query": "\"B0HTY113KC\" OR \"https://www.amazon.com/dp/B0HTY113KC\"",
+      "results": [],
+      "amazon_domain_found": false
+    },
     {
       "asin": "B0HNFXGT8R",
       "amazon_url": "https://www.amazon.com/dp/B0HNFXGT8R",
