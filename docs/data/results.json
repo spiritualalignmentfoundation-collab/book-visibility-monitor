@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T17:45:58.963392+00:00",
+  "checked_at": "2026-12-15T18:58:18.396022+00:00",
   "records": [
     {
       "asin": "B0HSS57J3W",
@@ -130,14 +130,6 @@
       "amazon_domain_found": false
     },
     {
-      "asin": "B0HTX2XDKT",
-      "amazon_url": "https://www.amazon.com/dp/B0HTX2XDKT",
-      "checked_at": "2026-12-15T05:34:38.236564+00:00",
-      "query": "\"B0HTX2XDKT\" OR \"https://www.amazon.com/dp/B0HTX2XDKT\"",
-      "results": [],
-      "amazon_domain_found": false
-    },
-    {
       "asin": "B0HHYZ654T",
       "amazon_url": "https://www.amazon.com/dp/B0HHYZ654T",
       "checked_at": "2026-12-15T09:28:31.452115+00:00",
@@ -174,6 +166,14 @@
       "amazon_url": "https://www.amazon.com/dp/B0HMYB28FT",
       "checked_at": "2026-12-15T17:45:58.963392+00:00",
       "query": "\"B0HMYB28FT\" OR \"https://www.amazon.com/dp/B0HMYB28FT\"",
+      "results": [],
+      "amazon_domain_found": false
+    },
+    {
+      "asin": "B0HTX2XDKT",
+      "amazon_url": "https://www.amazon.com/dp/B0HTX2XDKT",
+      "checked_at": "2026-12-15T18:58:18.396022+00:00",
+      "query": "\"B0HTX2XDKT\" OR \"https://www.amazon.com/dp/B0HTX2XDKT\"",
       "results": [],
       "amazon_domain_found": false
     }
