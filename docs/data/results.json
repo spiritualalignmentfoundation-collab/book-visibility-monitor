@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T23:03:48.549724+00:00",
+  "checked_at": "2026-12-16T23:37:30.897330+00:00",
   "records": [
     {
       "asin": "B0HJFD1FWD",
@@ -186,5 +186,11 @@
       "amazon_domain_found": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "asin": "B0HTY113KC",
+      "checked_at": "2026-12-16T23:37:30.897330+00:00",
+      "error": "<urlopen error timed out>"
+    }
+  ]
 }
