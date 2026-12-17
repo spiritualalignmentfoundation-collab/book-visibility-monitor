@@ -1,8 +1,16 @@
 {
-  "checked_at": "2026-12-17T21:54:53.741488+00:00",
+  "checked_at": "2026-12-17T22:27:00.802967+00:00",
   "books_total": 23,
   "books_with_results": 23,
   "latest_records": [
+    {
+      "asin": "B0HFC3RC4T",
+      "amazon_url": "https://www.amazon.com/dp/B0HFC3RC4T",
+      "checked_at": "2026-12-17T22:27:00.802967+00:00",
+      "query": "\"B0HFC3RC4T\" OR \"https://www.amazon.com/dp/B0HFC3RC4T\"",
+      "results": [],
+      "amazon_domain_found": false
+    },
     {
       "asin": "B0HMQRPD23",
       "amazon_url": "https://www.amazon.com/dp/B0HMQRPD23",
@@ -172,14 +180,6 @@
       "amazon_domain_found": false
     },
     {
-      "asin": "B0HFC3RC4T",
-      "amazon_url": "https://www.amazon.com/dp/B0HFC3RC4T",
-      "checked_at": "2026-12-16T11:59:57.891554+00:00",
-      "query": "\"B0HFC3RC4T\" OR \"https://www.amazon.com/dp/B0HFC3RC4T\"",
-      "results": [],
-      "amazon_domain_found": false
-    },
-    {
       "asin": "B0HP35MGQC",
       "amazon_url": "https://www.amazon.com/dp/B0HP35MGQC",
       "checked_at": "2026-12-16T03:29:16.077584+00:00",
@@ -188,11 +188,5 @@
       "amazon_domain_found": false
     }
   ],
-  "errors": [
-    {
-      "asin": "B0HFC3RC4T",
-      "checked_at": "2026-12-17T18:37:42.250496+00:00",
-      "error": "<urlopen error timed out>"
-    }
-  ]
+  "errors": []
 }
