@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T22:48:03.625603+00:00",
+  "checked_at": "2026-12-28T23:27:21.352041+00:00",
   "books_total": 23,
   "books_with_results": 23,
   "latest_records": [
@@ -188,5 +188,11 @@
       "amazon_domain_found": false
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "asin": "B0HSS57J3W",
+      "checked_at": "2026-12-28T23:27:21.352041+00:00",
+      "error": "<urlopen error timed out>"
+    }
+  ]
 }
