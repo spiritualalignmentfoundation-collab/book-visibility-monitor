@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T05:26:11.282397+00:00",
+  "checked_at": "2027-01-01T06:21:55.623116+00:00",
   "records": [
     {
       "asin": "B0HHKRRLHH",
@@ -170,18 +170,18 @@
       "amazon_domain_found": false
     },
     {
-      "asin": "B0HMPHZKWB",
-      "amazon_url": "https://www.amazon.com/dp/B0HMPHZKWB",
-      "checked_at": "2027-01-01T04:26:18.774257+00:00",
-      "query": "\"B0HMPHZKWB\" OR \"https://www.amazon.com/dp/B0HMPHZKWB\"",
-      "results": [],
-      "amazon_domain_found": false
-    },
-    {
       "asin": "B0HJFD1FWD",
       "amazon_url": "https://www.amazon.com/dp/B0HJFD1FWD",
       "checked_at": "2027-01-01T05:26:11.282397+00:00",
       "query": "\"B0HJFD1FWD\" OR \"https://www.amazon.com/dp/B0HJFD1FWD\"",
+      "results": [],
+      "amazon_domain_found": false
+    },
+    {
+      "asin": "B0HMPHZKWB",
+      "amazon_url": "https://www.amazon.com/dp/B0HMPHZKWB",
+      "checked_at": "2027-01-01T06:21:55.623116+00:00",
+      "query": "\"B0HMPHZKWB\" OR \"https://www.amazon.com/dp/B0HMPHZKWB\"",
       "results": [],
       "amazon_domain_found": false
     }
